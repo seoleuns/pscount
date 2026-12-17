@@ -40,7 +40,7 @@ Options:
 
 | Option | Description |
 |---|---|
-| `--model` | Path to a trained PSCount model version 1.0, "polystyrend_model_1" in our predict_fluo.sh |
+| `--model` | Path to a trained PSCount model version 1.0, "polystyrene_model" in our predict_fluo.sh |
 | `--input` | Directory of input `.tif` images |
 | `--output` | Output directory (default `./results`) |
 | `--test-labeled` | Labeled directory for ground-truth evaluation |
