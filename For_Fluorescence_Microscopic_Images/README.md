@@ -1,6 +1,6 @@
 # Particle Counting with Cluster Analysis
 
-Counts fluorescent particles in TIF images using a [Cellpose](https://github.com/MouseLand/cellpose) segmentation model, and classifies them by cluster size (singles, doublets, triplets, ...).
+Counts fluorescent particles in TIF images using the PSCOUNT model, and classifies them by cluster size (singles, doublets, triplets, ...).
 
 ## Features
 
