@@ -5,10 +5,9 @@ provided for testing and validation of the analysis code.
 
 ## Data Availability
 
-Due to GitHub's file size limit, the full example image dataset is
-hosted on Zenodo:
-
-- DOI: https://doi.org/10.5281/zenodo.25317454
+Due to file size limits, the example image dataset is not included
+in this repository. The data are available from the authors upon
+reasonable request (contact: seoleuns@kriss.re.kr).
   
 ## Contents
 
