@@ -1,10 +1,10 @@
 # Particle Counting with Cluster Analysis for Fluorescence Microscopic Images
 
-Counts fluorescent particles in TIF images using the PSCOUNT model, and classifies them by cluster size (singles, doublets, triplets, ...).
+Counts fluorescent particles in TIF images using the PSCount model, and classifies them by cluster size (singles, doublets, triplets, ...).
 
 ## Features
 
-- Particle counting with a pretrained or custom Cellpose model
+- Particle counting with the pretrained PSCount model
 - Cluster-size statistics: groups touching particles by center-to-center distance
   (linking distance auto-estimated from particle size, or set manually)
 - Per-image and aggregate statistics saved to CSV
@@ -64,7 +64,7 @@ Evaluation with a CSV ground truth (`filename,count`) is available via the
 | `clustered_fraction` | Fraction of all particles that are clustered |
 
 Also saved per image: `*_result.png` (contour visualization) and
-`*_prob_map.png` (Cellpose probability map). An aggregate summary over all
+`*_prob_map.png` (probability map). An aggregate summary over all
 images is printed at the end of each run.
 
 ## Cluster definition
