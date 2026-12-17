@@ -1,4 +1,4 @@
-# Particle Counting with Cluster Analysis
+# Particle Counting with Cluster Analysis for Fluorescence Microscopic Images
 
 Counts fluorescent particles in TIF images using the PSCOUNT model, and classifies them by cluster size (singles, doublets, triplets, ...).
 
