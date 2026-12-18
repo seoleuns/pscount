@@ -1,5 +1,5 @@
 #!/bin/bash
 python pipeline_fluo.py \
     --model ./output/models/polystyrene_model \
-    --input ./new_images \
+    --input ./images \
     --output ./results
