@@ -1,5 +1,5 @@
 """
-Create Cellpose training masks from point coordinates.
+Create PSCount training masks from point coordinates.
 """
 import re
 import numpy as np
