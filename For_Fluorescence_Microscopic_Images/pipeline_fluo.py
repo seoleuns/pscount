@@ -1,5 +1,5 @@
 """
-End-to-end pipeline for polystyrene particle counting.
+End-to-end pipeline for polystyrene particle counting (PSCount).
 
 This pipeline:
 1. Extracts red point coordinates from labeled images
