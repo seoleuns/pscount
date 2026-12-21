@@ -1,10 +1,10 @@
 # Particle Counting with Cluster Analysis for Fluorescence Microscopic Images
 
-Counts fluorescent particles in TIF images using the PSCount model, and classifies them by cluster size (singles, doublets, triplets, ...).
+Counts fluorescent particles in TIF images using the PSCount model, and classifies them by cluster size (singles, doublets, and more).
 
 ## Features
 
-- Particle counting with the pretrained PSCount model
+- Particle counting with the pretrained PSCount model of version 1.0
 - Cluster-size statistics: groups touching particles by center-to-center distance
   (linking distance auto-estimated from particle size, or set manually)
 - Per-image and aggregate statistics saved to CSV
@@ -71,5 +71,5 @@ images is printed at the end of each run.
 
 Two particles belong to the same cluster if their centroids are closer than
 `link_dist = link_factor x median particle diameter` (default `link_factor = 1.3`).
-Clusters are the connected components of this relation. Adjust `link_factor`
-(e.g. 1.2) in `analyze_clusters()` if nearby but non-touching particles get merged.
+Clusters are the connected components of this relation. The `link_factor` (an argument of `analyze_clusters()`) is a tunable parameter;
+adjust it according to your sample and imaging conditions.
